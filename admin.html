@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171717"><title>مدیریت | آدمک استور</title><link rel="stylesheet" href="admin.css"></head>
+<body>
+<header class="admin-header"><a href="index.html" class="back">← بازگشت به فروشگاه</a><a href="index.html" class="admin-brand"><span>آ</span><b>آدمک استور <small>پنل مدیریت محلی</small></b></a></header>
+<main class="admin-main">
+  <div class="page-title"><div><span class="eyebrow">ADAMAK STORE / CONTROL</span><h1>پنل مدیریت</h1><p>مدیریت سفارش‌ها و محصولات ذخیره‌شده در همین مرورگر</p></div><span class="local-pill">ذخیره‌سازی محلی</span></div>
+  <div class="notice">⚠ این پنل رمز عبور یا احراز هویت واقعی ندارد. هر کسی که به این صفحه در همین مرورگر دسترسی داشته باشد می‌تواند اطلاعات محلی را ببیند یا تغییر دهد. برای استفاده واقعی و چنددستگاهی باید به بک‌اند امن مانند Supabase متصل شود.</div>
+  <nav class="tabs"><button class="tab active" data-tab="orders">سفارش‌ها</button><button class="tab" data-tab="products">محصولات</button></nav>
+  <section id="ordersPanel" class="panel"><div class="panel-heading"><h2>سفارش‌های ثبت‌شده</h2><span id="ordersCount"></span></div><div id="ordersList"></div></section>
+  <section id="productsPanel" class="panel" hidden><div class="panel-heading"><h2>مدیریت محصولات</h2><button class="dark-btn" id="addProduct">＋ افزودن محصول</button></div><div id="productsList"></div></section>
+</main>
+<dialog id="productDialog"><form id="productForm"><div class="dialog-title"><h2 id="productDialogTitle">افزودن محصول</h2><button type="button" id="closeProductDialog" class="x-btn">×</button></div><input type="hidden" name="id"><label>نام محصول<input name="name" required maxlength="80"></label><label>دسته‌بندی<select name="category"><option value="hoodie">هودی</option><option value="tshirt">تیشرت</option><option value="sweatshirt">دورس</option></select></label><label>قیمت (تومان)<input name="price" type="number" min="0" required></label><label>موجودی<input name="stock" type="number" min="0" required></label><label>مسیر تصویر<input name="image" placeholder="images/hoodie-black.svg" required></label><label>توضیحات<input name="description" maxlength="180"></label><button class="dark-btn full" type="submit">ذخیره محصول</button></form></dialog>
+<script src="admin.js"></script>
+</body></html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#202020"/><stop offset="1" stop-color="#d9d8d1"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<rect width="640" height="640" rx="36" fill="#d9d8d1"/><ellipse cx="320" cy="555" rx="165" ry="25" fill="#000" opacity=".12" filter="url(#s)"/>
+<g stroke="#000" stroke-opacity=".12" stroke-width="4" stroke-linejoin="round" fill="url(#g)">
+<path d="M235 125 Q260 70 320 78 Q380 70 405 125 L475 165 L545 310 L470 350 L430 280 L435 510 Q320 550 205 510 L210 280 L170 350 L95 310 L165 165 Z"/><path d="M235 125 Q250 205 320 210 Q390 205 405 125 Q390 65 320 60 Q250 65 235 125Z" fill="none" stroke="#000" stroke-opacity=".2"/><path d="M290 195 L300 250 M350 195 L340 250" fill="none" stroke="#000" stroke-opacity=".25"/>
+</g>
+<g fill="#f5f1e7" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800"><text x="320" y="350" font-size="54" letter-spacing="3">ADAMAK</text><text x="320" y="380" font-size="14" letter-spacing="6">ORIGINAL</text></g>
+<text x="320" y="600" text-anchor="middle" fill="#777" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">BLACK HOODIE</text></svg>
